@@ -1,5 +1,5 @@
+import needaPhoto from '../assets/needa-photo.jpg'
 import { HERO_PILLS, PROFILE } from '../data/resume'
-import { HeroPortraitIllustration } from './Artwork'
 
 export default function HeroSection({ onOpenWhatsApp }) {
   return (
@@ -103,7 +103,14 @@ export default function HeroSection({ onOpenWhatsApp }) {
               <span className="stamp-center-heart">★</span>
             </div>
 
-            <HeroPortraitIllustration />
+            <div className="hero-photo-frame">
+              <div className="hero-photo-blob" aria-hidden="true" />
+              <img
+                src={needaPhoto}
+                alt="Needa V. Borkar at her desk"
+                className="hero-photo-img"
+              />
+            </div>
 
             <button
               type="button"

@@ -1,5 +1,5 @@
+import needaPhoto from '../assets/needa-photo.jpg'
 import { PROFILE } from '../data/resume'
-import { AboutPortraitIllustration } from './Artwork'
 
 export default function AboutSection({ onOpenResume, onOpenWhatsApp }) {
   return (
@@ -8,7 +8,14 @@ export default function AboutSection({ onOpenResume, onOpenWhatsApp }) {
         <div className="about-grid">
           {/* Left Portrait Composition */}
           <div className="about-portrait-stage">
-            <AboutPortraitIllustration />
+            <div className="about-photo-frame">
+              <div className="about-photo-orange-bg" aria-hidden="true" />
+              <img
+                src={needaPhoto}
+                alt="Needa V. Borkar"
+                className="about-photo-img"
+              />
+            </div>
 
             <span className="about-floating-tag about-floating-tag--1">
               Influencer Marketing
